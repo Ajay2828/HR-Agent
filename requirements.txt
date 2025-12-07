@@ -1,0 +1,9 @@
+Flask
+gunicorn
+requests
+python-dotenv
+sqlalchemy
+psycopg2-binary
+pdfminer.six
+python-multipart
+python-multipart
